@@ -1,0 +1,4 @@
+[[mgr.prepend_keymap]]
+on = "<C-o>"
+run = 'shell "$SHELL" --block'
+desc = "Toggle shell"   
