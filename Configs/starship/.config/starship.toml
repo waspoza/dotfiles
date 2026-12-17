@@ -7,6 +7,7 @@ $username$hostname\
 [](bg:#33658A fg:#1a3446)\
 $directory\
 ${custom.dir}\
+${env_var.yazi_level}\
 [](fg:#33658A)\
 $git_branch\
 $git_status\
@@ -23,6 +24,13 @@ transient = "${custom.transient} $character"
 
 [character]
 success_symbol = '[ \$](bold)'
+
+[env_var.yazi_level]
+description = "Indicate the shell was launched by yazi"
+variable = "YAZI_LEVEL"
+symbol = "🆈 "
+format = '[$symbol]($style)'
+style = "bg:#33658A"
 
 [custom.dir]
 command = "tidelike -s '  ~' -l 40"
