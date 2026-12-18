@@ -2,3 +2,14 @@
 on = "<C-o>"
 run = 'shell "$SHELL" --block'
 desc = "Toggle shell"   
+
+[[mgr.prepend_keymap]]
+on   = "<Enter>"
+run  = "plugin smart-enter"
+desc = "Enter the child directory, or open the file"
+
+[[mgr.prepend_keymap]]
+on = "<C-h>"
+run = 'shell --block "xxd %h"|bat'
+desc = "View file in hexdump"
+

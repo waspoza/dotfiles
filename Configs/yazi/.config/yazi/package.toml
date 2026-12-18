@@ -5,3 +5,9 @@ deps = []
 use = "AdithyanA2005/nord"
 rev = "5bafa82"
 hash = "5b64f098ab4b867de90561685c8f9b32"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:smart-enter"
+rev = "1ef5fe0"
+hash = "187cc58ba7ac3befd49c342129e6f1b6"
+
